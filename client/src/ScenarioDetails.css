@@ -1,0 +1,342 @@
+
+.scenario-details-page {
+  min-height: 100vh;
+  background: #F7F4F6;
+  color: #423441;
+  padding: 30px 6%;
+  box-sizing: border-box;
+}
+
+.details-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.details-header button {
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.details-header button:hover {
+  background: #705267;
+}
+
+.details-header span {
+  color: #705267;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.details-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.details-intro {
+  background: #423441;
+  color: #F7F4F6;
+  padding: 35px;
+  border-radius: 14px;
+  margin-bottom: 35px;
+}
+
+.details-intro > span,
+.add-decision-section > span {
+  color: #F7F4F6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.details-intro h1 {
+  font-size: 32px;
+  margin: 15px 0;
+}
+
+.details-intro p,
+.details-intro small {
+  color: #F7F4F6;
+  line-height: 1.7;
+}
+
+.scenario-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.scenario-actions button {
+  background: #705267;
+  color: #F7F4F6;
+  border: 1px solid #705267;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.scenario-actions button:hover {
+  background: #423441;
+}
+
+.scenario-actions .delete-scenario-button {
+  background: #423441;
+  border: 1px solid #F7F4F6;
+}
+
+.edit-scenario-section,
+.add-decision-section {
+  background: #F7F4F6;
+  border: 2px solid #705267;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 35px;
+}
+
+.edit-scenario-section h2,
+.add-decision-section h2 {
+  color: #423441;
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+.edit-scenario-section form,
+.add-decision-section form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.edit-scenario-section label,
+.add-decision-section label {
+  color: #423441;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.edit-scenario-section input,
+.edit-scenario-section textarea,
+.add-decision-section input,
+.add-decision-section textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 2px solid #705267;
+  border-radius: 8px;
+  background: #F7F4F6;
+  color: #423441;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+}
+
+.edit-scenario-section input:focus,
+.edit-scenario-section textarea:focus,
+.add-decision-section input:focus,
+.add-decision-section textarea:focus {
+  border-color: #423441;
+}
+
+.edit-scenario-section textarea,
+.add-decision-section textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.edit-scenario-section form button,
+.add-decision-section form button {
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  padding: 14px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.edit-scenario-section form button:hover,
+.add-decision-section form button:hover {
+  background: #705267;
+}
+
+.decisions-section {
+  margin-bottom: 35px;
+}
+
+.decisions-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.decisions-heading div > span {
+  color: #705267;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.decisions-heading h2 {
+  color: #423441;
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.decisions-heading > span {
+  background: #705267;
+  color: #F7F4F6;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.decision-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #F7F4F6;
+  border: 2px solid #705267;
+  border-radius: 12px;
+  padding: 22px;
+  margin-bottom: 16px;
+}
+
+.decision-number {
+  min-width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #423441;
+  color: #F7F4F6;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.decision-content {
+  flex: 1;
+}
+
+.decision-content h3 {
+  color: #423441;
+  margin: 0 0 10px;
+}
+
+.decision-content p {
+  color: #705267;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.decision-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.decision-values span {
+  background: #705267;
+  color: #F7F4F6;
+  padding: 8px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.empty-decisions {
+  border: 2px dashed #705267;
+  border-radius: 12px;
+  padding: 30px;
+  text-align: center;
+}
+
+.empty-decisions h3 {
+  color: #423441;
+}
+
+.empty-decisions p {
+  color: #705267;
+}
+
+.decision-input-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.decision-input-row > div {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.run-simulation-button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 16px;
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.run-simulation-button:hover {
+  background: #705267;
+}
+
+.run-simulation-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.scenario-message {
+  color: #705267;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+@media (max-width: 650px) {
+  .scenario-details-page {
+    padding: 20px 5%;
+  }
+
+  .details-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .details-intro {
+    padding: 24px;
+  }
+
+  .details-intro h1 {
+    font-size: 26px;
+  }
+
+  .decision-input-row {
+    grid-template-columns: 1fr;
+  }
+
+  .decisions-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

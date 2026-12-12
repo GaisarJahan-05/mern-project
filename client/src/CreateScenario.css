@@ -1,0 +1,222 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.create-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #423441, #594456, #705267);
+  font-family: "Segoe UI", sans-serif;
+  color: #423441;
+}
+
+/* HEADER */
+
+.create-header {
+  min-height: 76px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #423441;
+  border-bottom: 1px solid #705267;
+}
+
+.create-header button {
+  padding: 11px 18px;
+  background: #705267;
+  color: #F7F4F6;
+  border: 1px solid #a18b9c;
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.create-header button:hover {
+  background: #8b7185;
+  transform: translateY(-2px);
+}
+
+.create-header span {
+  color: #e0d4df;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* MAIN CONTAINER */
+
+.create-container {
+  width: min(100% - 40px, 1050px);
+  margin: 0 auto;
+  padding: 65px 0 80px;
+}
+
+/* HEADING */
+
+.create-heading {
+  margin-bottom: 35px;
+}
+
+.create-heading > span {
+  color: #d9cbd6;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.create-heading h1 {
+  color: #F7F4F6;
+  font-size: clamp(32px, 4vw, 44px);
+  letter-spacing: -1.2px;
+  margin: 12px 0;
+}
+
+.create-heading p {
+  color: #e0d4df;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* FORM CARD */
+
+.create-card {
+  width: 100%;
+  max-width: 760px;
+  padding: 42px;
+  background: linear-gradient(145deg, #d9cbd6, #c9b6c7, #bda8bb);
+  border: 1px solid #a18b9c;
+  border-radius: 20px;
+  box-shadow: 0 20px 50px rgba(25, 15, 27, 0.25);
+}
+
+.create-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.create-card label {
+  color: #423441;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 22px 0 9px;
+}
+
+.create-card label:first-child {
+  margin-top: 0;
+}
+
+/* INPUT FIELDS */
+
+.create-card input,
+.create-card select,
+.create-card textarea {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #a18b9c;
+  border-radius: 10px;
+  background: #c9b6c7;
+  color: #423441;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  transition: 0.25s;
+}
+
+.create-card input::placeholder,
+.create-card textarea::placeholder {
+  color: #705267;
+  opacity: 0.85;
+}
+
+.create-card input:focus,
+.create-card select:focus,
+.create-card textarea:focus {
+  background: #e0d4df;
+  border-color: #705267;
+  box-shadow: 0 0 0 3px rgba(112, 82, 103, 0.18);
+}
+
+.create-card select {
+  cursor: pointer;
+}
+
+.create-card select option {
+  background: #d9cbd6;
+  color: #423441;
+}
+
+.create-card textarea {
+  resize: vertical;
+  min-height: 145px;
+  line-height: 1.7;
+}
+
+/* MESSAGE */
+
+.create-message {
+  padding: 14px 16px;
+  background: #bda8bb;
+  color: #423441;
+  border-left: 4px solid #705267;
+  border-radius: 8px;
+  font-size: 13px;
+  margin-top: 22px;
+}
+
+/* SUBMIT BUTTON */
+
+.create-card button[type="submit"] {
+  width: 100%;
+  margin-top: 28px;
+  padding: 16px;
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #705267;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.create-card button[type="submit"]:hover {
+  background: #705267;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(66, 52, 65, 0.2);
+}
+
+.create-card button[type="submit"]:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .create-header {
+    padding: 15px 20px;
+    gap: 12px;
+  }
+
+  .create-header span {
+    font-size: 9px;
+    text-align: right;
+  }
+
+  .create-container {
+    padding: 42px 0 55px;
+  }
+
+  .create-card {
+    padding: 25px 20px;
+  }
+
+  .create-heading h1 {
+    font-size: 31px;
+  }
+}

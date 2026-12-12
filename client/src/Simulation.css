@@ -1,0 +1,315 @@
+
+.simulation-page {
+  min-height: 100vh;
+  background: #F7F4F6;
+  color: #423441;
+  padding: 30px 6%;
+  box-sizing: border-box;
+}
+
+.simulation-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.simulation-header button {
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  padding: 11px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.simulation-header button:hover {
+  background: #705267;
+}
+
+.simulation-header span {
+  color: #705267;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.simulation-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.simulation-intro {
+  margin-bottom: 30px;
+}
+
+.simulation-intro > span,
+.results-heading div > span {
+  color: #705267;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.simulation-intro h1 {
+  color: #423441;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+.simulation-intro p {
+  color: #705267;
+  font-size: 15px;
+}
+
+.simulation-intro small {
+  color: #705267;
+  line-height: 1.6;
+}
+
+.formula-card {
+  background: #423441;
+  color: #F7F4F6;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+.formula-card h2 {
+  color: #F7F4F6;
+  font-size: 20px;
+  margin: 0 0 15px;
+}
+
+.formula-card p {
+  color: #F7F4F6;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.formula-card small {
+  color: #F7F4F6;
+  line-height: 1.6;
+}
+
+.results-section {
+  margin-bottom: 30px;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.results-heading h2 {
+  color: #423441;
+  font-size: 25px;
+  margin: 8px 0;
+}
+
+.results-heading > span {
+  background: #705267;
+  color: #F7F4F6;
+  padding: 9px 13px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.empty-simulation {
+  background: #F7F4F6;
+  border: 2px dashed #705267;
+  border-radius: 12px;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.empty-simulation h2 {
+  color: #423441;
+}
+
+.empty-simulation p {
+  color: #705267;
+  font-size: 14px;
+}
+
+.empty-simulation button {
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  padding: 13px 22px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 15px;
+}
+
+.empty-simulation button:hover {
+  background: #705267;
+}
+
+.result-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  background: #F7F4F6;
+  border: 2px solid #705267;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 17px;
+}
+
+.result-rank {
+  min-width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #423441;
+  color: #F7F4F6;
+  border-radius: 8px;
+  font-weight: 700;
+}
+
+.result-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.result-content h3 {
+  color: #423441;
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+
+.result-content p {
+  color: #705267;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.result-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 15px 0;
+  color: #705267;
+  font-size: 13px;
+}
+
+.result-metrics strong {
+  color: #423441;
+}
+
+.score-track {
+  width: 100%;
+  height: 9px;
+  background: #705267;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.score-fill {
+  height: 100%;
+  background: #423441;
+  border-radius: 10px;
+}
+
+.best-label {
+  color: #423441;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.recommendation-card {
+  background: #423441;
+  color: #F7F4F6;
+  padding: 30px;
+  border-radius: 12px;
+  margin-top: 30px;
+}
+
+.recommendation-card span {
+  color: #F7F4F6;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.recommendation-card h2 {
+  color: #F7F4F6;
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.recommendation-card p {
+  color: #F7F4F6;
+  line-height: 1.6;
+}
+
+.recommendation-card strong {
+  color: #F7F4F6;
+  font-size: 23px;
+}
+
+.run-simulation-button {
+  width: 100%;
+  margin-top: 18px;
+  padding: 15px;
+  background: #423441;
+  color: #F7F4F6;
+  border: 1px solid #423441;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.run-simulation-button:hover {
+  background: #705267;
+}
+
+.run-simulation-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.simulation-message {
+  color: #705267;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+@media (max-width: 650px) {
+  .simulation-page {
+    padding: 20px 5%;
+  }
+
+  .simulation-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .simulation-intro h1 {
+    font-size: 28px;
+  }
+
+  .results-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .result-card {
+    flex-wrap: wrap;
+  }
+
+  .best-label {
+    width: 100%;
+  }
+}
